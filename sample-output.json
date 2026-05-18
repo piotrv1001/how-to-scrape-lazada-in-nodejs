@@ -1,0 +1,61 @@
+[
+    {
+        "itemId": "3179771414",
+        "skuId": "21628177316",
+        "url": "https://www.lazada.sg/products/pdp-i3179771414.html",
+        "countryCode": "sg",
+        "title": "Google Pixel XL Original Unlocked 4GB RAM 32GB ROM Android 4G LTE Phone",
+        "price": 118.84,
+        "currency": "SGD",
+        "discountPercent": 20,
+        "soldCount": 5,
+        "reviewCount": 1,
+        "ratingAverage": 5,
+        "images": [
+            "https://img.lazcdn.com/g/p/0091046bf97944f4218cd858f1c6c6a7.jpg_200x200q75.jpg"
+        ],
+        "source": "category",
+        "scrapedAt": "2026-05-17T11:30:32.480Z"
+    },
+    {
+        "itemId": "100362025",
+        "skuId": "16307225598",
+        "url": "https://www.lazada.sg/products/pdp-i100362025-s16307225598.html",
+        "countryCode": "sg",
+        "title": "Superchia Organic Chia Seeds 500g USDA-certified(expiry 2028)",
+        "brand": "SuperFarm",
+        "breadcrumbs": ["Groceries", "Food Staples & Cooking Essentials", "Dried Goods"],
+        "category": "Dried Goods",
+        "categoryId": "10003344",
+        "price": 18,
+        "currency": "SGD",
+        "images": [
+            "https://laz-img-sg.alicdn.com/p/ae6ce73aec2f3bd8ddda4bacd0577003.jpg",
+            "https://laz-img-sg.alicdn.com/p/bc9c9a88db0a7ec21f8d532155b90b85.jpg"
+        ],
+        "variants": [
+            { "skuId": "100367035", "options": { "propPath": "120132602:2 packs (500gx2)" } }
+        ],
+        "seller": { "id": "1677" },
+        "source": "pdp",
+        "scrapedAt": "2026-05-17T11:16:52.696Z"
+    },
+    {
+        "itemId": "2845192388",
+        "skuId": "18234567891",
+        "url": "https://www.lazada.sg/products/pdp-i2845192388.html",
+        "countryCode": "sg",
+        "title": "Wireless Bluetooth Earbuds with Charging Case - Noise Cancelling",
+        "price": 29.90,
+        "currency": "SGD",
+        "discountPercent": 45,
+        "soldCount": 1240,
+        "reviewCount": 312,
+        "ratingAverage": 4.6,
+        "images": [
+            "https://img.lazcdn.com/g/p/8a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p.jpg_200x200q75.jpg"
+        ],
+        "source": "category",
+        "scrapedAt": "2026-05-17T11:32:14.221Z"
+    }
+]

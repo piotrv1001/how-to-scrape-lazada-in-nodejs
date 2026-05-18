@@ -1,0 +1,22 @@
+{
+  "name": "how-to-scrape-lazada-in-nodejs",
+  "version": "1.0.0",
+  "description": "Node.js example showing how to scrape Lazada product listings using the Apify Lazada Listings Scraper actor.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "lazada",
+    "scraper",
+    "apify",
+    "nodejs",
+    "web-scraping"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "apify-client": "^2.9.3",
+    "dotenv": "^16.4.5"
+  }
+}
